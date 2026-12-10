@@ -1,0 +1,5 @@
+.DS_Store
+.build/
+.swiftpm/
+Folio.app/Contents/MacOS/Folio
+Folio.app/Contents/_CodeSignature/
