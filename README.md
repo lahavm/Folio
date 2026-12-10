@@ -42,6 +42,10 @@ Download the latest macOS app bundle from [Releases](https://github.com/lahavm/F
 
 ## Build from Source
 
+
+
+<img width="2546" height="1417" alt="image" src="https://github.com/user-attachments/assets/c4d71e21-53e5-4ee2-9465-4f1a3e953209" />
+
 Requires macOS 14.0+ and Swift 6+ (Xcode or Apple Command Line Tools).
 
 ```bash
