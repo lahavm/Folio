@@ -1,5 +1,7 @@
 .DS_Store
 .build/
 .swiftpm/
+dist/
+*.zip
 Folio.app/Contents/MacOS/Folio
 Folio.app/Contents/_CodeSignature/
